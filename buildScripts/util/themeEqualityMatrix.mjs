@@ -236,6 +236,25 @@ export const COMPONENT_MATRIX = Object.freeze([
             '.neo-chat-part-unknown-toggle'
         ]
     },
+    {
+        id                 : 'chat-thread-list',
+        package            : 'chat',
+        cellId             : 'chat-thread-list',
+        stateTargetSelector: '.neo-list-item',
+        stateTargets       : {
+            hover: ['.neo-list-item', '.neo-chat-thread-actions-btn']
+        },
+        states: ['default', 'hover', 'focus', 'selected'],
+        parts : [
+            '.neo-chat-thread-list',
+            '.neo-list-item',
+            '.neo-chat-thread-row',
+            '.neo-chat-thread-title',
+            '.neo-chat-thread-status',
+            '.neo-chat-thread-time',
+            '.neo-chat-thread-actions-btn'
+        ]
+    },
     // code
     {
         id                 : 'live-preview',
